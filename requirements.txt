@@ -1,0 +1,6 @@
+# Keep these direct dependencies aligned with pyproject.toml.
+ipykernel>=6.29,<8
+matplotlib>=3.9,<4
+numpy>=2.0,<3
+pandas>=2.2,<4
+scikit-learn>=1.6,<2

@@ -1,0 +1,16 @@
+[project]
+name = "ml-learning-notebooks"
+version = "0.1.0"
+description = "Short, visual notebooks for learning classical machine learning"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.29,<8",
+    "matplotlib>=3.9,<4",
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.6,<2",
+]
+
+[tool.uv]
+package = false

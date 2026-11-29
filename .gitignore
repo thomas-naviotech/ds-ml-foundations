@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+rules.md
+AGENTS.md
+IDEA.md
+log.md
